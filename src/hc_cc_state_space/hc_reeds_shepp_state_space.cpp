@@ -18,6 +18,7 @@
 #include <algorithm>
 #include <cmath>
 #include <limits>
+#include <iostream>
 
 #include "steering_functions/hc_cc_state_space/hc_reeds_shepp_state_space.hpp"
 #include "steering_functions/utilities/utilities.hpp"
@@ -52,6 +53,7 @@ vector<pair<State, Control>> HC_Reeds_Shepp_State_Space::predict_state(const Sta
     return states_controls;
   }
 
+  // TODO (Schumann) why is state.d ignored here? If it is !=0.0 it should be taken into account, right?
   states_controls.reserve(4);
   double sgn_kappa = sgn(state.kappa);
   pair<State, Control> state_control1, state_control2, state_control3, state_control4;

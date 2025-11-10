@@ -26,6 +26,10 @@
 #include "steering_functions/hc_cc_state_space/hc0pm_reeds_shepp_state_space.hpp"
 #include "steering_functions/hc_cc_state_space/hcpm0_reeds_shepp_state_space.hpp"
 #include "steering_functions/hc_cc_state_space/hcpmpm_reeds_shepp_state_space.hpp"
+#include "steering_functions/hc_cc_state_space/cc00_reeds_shepp_state_space.hpp"
+#include "steering_functions/hc_cc_state_space/ccpm0_dubins_state_space.hpp"
+#include "steering_functions/hc_cc_state_space/cc0pm_dubins_state_space.hpp"
+#include "steering_functions/hc_cc_state_space/ccpmpm_dubins_state_space.hpp"
 #include "steering_functions/steering_functions.hpp"
 
 namespace steering
@@ -52,10 +56,15 @@ public:
 
 private:
   /** \brief Required state spaces */
-  HC00_Reeds_Shepp_State_Space hc00_reeds_shepp_state_space_;
-  HC0pm_Reeds_Shepp_State_Space hc0pm_reeds_shepp_state_space_;
-  HCpm0_Reeds_Shepp_State_Space hcpm0_reeds_shepp_state_space_;
-  HCpmpm_Reeds_Shepp_State_Space hcpmpm_reeds_shepp_state_space_;
+//  HC00_Reeds_Shepp_State_Space hc00_reeds_shepp_state_space_;
+//  HC0pm_Reeds_Shepp_State_Space hc0pm_reeds_shepp_state_space_;
+//  HCpm0_Reeds_Shepp_State_Space hcpm0_reeds_shepp_state_space_;
+//  HCpmpm_Reeds_Shepp_State_Space hcpmpm_reeds_shepp_state_space_;
+
+  CC00_Reeds_Shepp_State_Space hc00_reeds_shepp_state_space_;
+  CC0pm_Dubins_State_Space hc0pm_reeds_shepp_state_space_;
+  CCpm0_Dubins_State_Space hcpm0_reeds_shepp_state_space_;
+  CCpmpm_Dubins_State_Space hcpmpm_reeds_shepp_state_space_;
 };
 
 } // namespace steering
