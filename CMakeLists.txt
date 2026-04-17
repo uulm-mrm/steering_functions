@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.0.2)
+cmake_minimum_required(VERSION 3.25)
 project(steering_functions)
 
 set(PROJECT_VERSION 0.3.0)
@@ -39,6 +39,10 @@ add_library(${PROJECT_NAME}
     src/utilities/utilities.cpp
     src/filter/ekf.cpp
     ${SRC_HC_CC_SS}
+)
+
+target_compile_options(${PROJECT_NAME} PUBLIC
+        $<$<CXX_COMPILER_ID:GNU,Clang>:-w>
 )
 
 target_include_directories(${PROJECT_NAME}
